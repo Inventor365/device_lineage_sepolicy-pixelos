@@ -6,3 +6,7 @@ hal_client_domain(platform_app, hal_lineage_livedisplay)
 
 # Allow PowerShare HAL service to be found
 hal_client_domain(platform_app, hal_lineage_powershare)
+
+# Allow LMOFreeform and LMOFreeformSidebar (platform-signed) to find lmo_freeform
+allow platform_app lmo_freeform_service:service_manager find;
+

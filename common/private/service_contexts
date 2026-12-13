@@ -6,3 +6,5 @@ lineagelivedisplay                        u:object_r:lineage_livedisplay_service
 lineagesensitivephone                     u:object_r:lineage_sensitive_phone_numbers_service:s0
 lineagetrust                              u:object_r:lineage_trust_service:s0
 profile                                   u:object_r:lineage_profile_service:s0
+lmo_freeform                              u:object_r:lmo_freeform_service:s0
+
